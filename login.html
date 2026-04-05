@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Login | Handcrafted Leather Goods</title>
+
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="checkout-view">
+
+  <!-- HEADER -->
+  <header class="site-header">
+  <div class="navbar">
+
+    <div class="brand">
+      <img src="images/logo.png" alt="Handcrafted Leather logo" class="brand-logo">
+      <span class="site-title">Handcrafted Leather</span>
+    </div>
+
+    <nav class="primary-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="actions">
+  <div class="search">
+    <i class="fas fa-search"></i>
+    <input type="text" placeholder="Search">
+  </div>
+  <a href="checkout.html">Cart</a>
+  <a href="login.html">Login</a>
+</div>
+
+  </div>
+</header>
+
+  <!-- LOGIN -->
+  <main class="login-page">
+
+    <div class="login-box">
+
+  <h1>Login</h1>
+
+  <div class="form-group">
+    <label for="email">Email</label>
+    <input id="email" type="email">
+  </div>
+
+  <div class="form-group">
+    <label for="password">Password</label>
+    <input id="password" type="password">
+  </div>
+
+  <!-- REMEMBER + FORGOT (ISTA LINIJA) -->
+  <div class="login-actions">
+    <label class="remember">
+      <input type="checkbox">
+      Remember me
+    </label>
+
+    <a href="#" class="forgot-link">Forgot password?</a>
+  </div>
+
+  <!-- LOGIN BUTTON – FULL WIDTH -->
+  <button onclick="handleLogin()" class="button login-btn">Login</button>
+
+  <p class="create-account">
+    Or <a href="#">Create an Account</a>
+  </p>
+
+</div>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+  <div class="footer-wrap">
+
+    <div class="footer1">
+      <section>
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="new-arrivals.html">New Arrivals</a></li>
+          <li><a href="best-sellers.html">Best Sellers</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="sustainability.html">Sustainability</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h4>Support</h4>
+        <ul>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="shipping.html">Shipping</a></li>
+          <li><a href="returns.html">Returns</a></li>
+        </ul>
+      </section>
+    </div>
+
+
+  <div class="footer2">
+        <div class="footer-social">
+          <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+          <a href="https://twitter.com" target="_blank"><i class="fab fa-x-twitter"></i></a>
+          <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+        </div>
+
+        <p class="footer-credit">Designed by Bilal Topoljak</p>
+      </div>
+
+    </div>
+</footer>
+<script src="js/main.js"></script>
+
+
+</body>
+</html>
